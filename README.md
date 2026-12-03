@@ -20,7 +20,7 @@ My workflow, prompts and lessons learned live in **[ai-dev-playbook](https://git
 |---|---|---|
 | [ai-dev-playbook](https://github.com/northps/ai-dev-playbook) | How I brief, check and ship work done with AI | 🟢 Live |
 | [pm25-mcp](https://github.com/northps/pm25-mcp) | MCP server so AI assistants can query air-quality data | 🟢 Live |
-| pm25-digital-twin | City-scale PM2.5 digital twin dashboard | 🛠️ In progress |
+| [pm25-digital-twin](https://github.com/northps/pm25-digital-twin) | 3D PM2.5 map of Thailand with a 72-hour forecast timeline | 🟢 Live |
 | esp32-agent-car | Voice-commanded robot car that sees and decides with a vision-language model | 🗓️ Planned |
 
 ### Stack
