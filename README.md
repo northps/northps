@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm North 👋
 
-<!--
-**northps/northps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI-native software engineer — Computer Vision & Edge AI**
 
-Here are some ideas to get you started:
+I build systems with AI inside them — agents, vision, sensors —
+and I build them *with* AI, with tests and evals to keep it honest.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+- 🤖 **AI agents & tool use** — LLMs that call tools, read data and act in the real world
+- 👁️ **Computer vision on the edge** — detection, tracking, small devices, messy real-world video
+- 📡 **Sensors & IoT** — cameras, radar, mmWave, microcontrollers
+- 📊 **Data you can actually use** — dashboards and digital twins
+
+### How I work with AI
+I treat AI as a fast, tireless teammate that still needs a good brief and a code review.
+My workflow, prompts and lessons learned live in **[ai-dev-playbook](https://github.com/northps/ai-dev-playbook)**.
+
+### Building now
+| Project | What it shows | Status |
+|---|---|---|
+| [ai-dev-playbook](https://github.com/northps/ai-dev-playbook) | How I brief, check and ship work done with AI | 🟢 Live |
+| pm25-mcp | MCP server so AI assistants can query air-quality data | 🛠️ In progress |
+| pm25-digital-twin | City-scale PM2.5 digital twin dashboard | 🛠️ In progress |
+| esp32-agent-car | Voice-commanded robot car that sees and decides with a vision-language model | 🗓️ Planned |
+
+### Stack
+Python · PyTorch · YOLO · ByteTrack · FastAPI · Docker · Kubernetes · Linux · GitHub Actions · Claude / MCP
+
+---
+📫 Reach me on [LinkedIn](https://www.linkedin.com/) <!-- TODO: replace with your LinkedIn URL -->
